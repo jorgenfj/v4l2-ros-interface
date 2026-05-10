@@ -1,0 +1,2 @@
+add_subdirectory(usb_cam_capture)
+add_subdirectory(usb_cam_publisher)
